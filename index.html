@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RAZMERIN NECHCHI — oyoq kiyimlar katalogi.">
+  <title>RAZMERIN NECHCHI | Oyoq kiyimlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">R</span><span>RAZMERIN<br><b>NECHCHI</b></span></a>
+<nav><a href="#catalog">Katalog</a><a href="#about">Biz haqimizda</a><a href="#footer">Aloqa</a></nav>
+<button class="bag" id="bagBtn" aria-label="Tanlanganlar">♡ <span id="bagCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">YANGI MAVSUM · 2026</span><h1>Har qadamda<br><em>o‘z uslubing.</em></h1>
+  <p>Har kun uchun qulaylik va o‘ziga xos ko‘rinish. O‘zingizga mos juftlikni tanlang.</p>
+  <a class="primary-btn" href="#catalog">Katalogni ko‘rish <span>↗</span></a>
+  <div class="hero-note"><span class="dot"></span> 30 ta tanlangan model</div></div>
+  <div class="hero-art"><div class="hero-circle"></div><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=90" alt="Qizil sport oyoq kiyimi"><div class="float-tag">STEP INTO<br><b>YOUR STYLE</b></div></div>
+</section>
+<section class="catalog" id="catalog">
+  <div class="section-head"><div><span class="eyebrow">TANLOV SIZDAN</span><h2>Oyoq kiyimlar</h2></div><span class="result-count" id="resultCount">30 ta mahsulot</span></div>
+  <div class="tools"><div class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Model yoki brendni qidiring..."></div>
+  <div class="filters"><button class="filter active" data-filter="all">Barchasi</button><button class="filter" data-filter="Erkaklar">Erkaklar</button><button class="filter" data-filter="Ayollar">Ayollar</button><button class="filter" data-filter="Unisex">Unisex</button></div>
+  <select id="sortSelect" aria-label="Saralash"><option value="default">Saralash</option><option value="low">Narx: arzondan</option><option value="high">Narx: qimmatdan</option></select></div>
+  <div class="grid" id="productGrid"></div>
+  <p class="source-note">Narxlar va mahsulot nomlari manba sahifalaridan olingan katalog ma’lumotlari. Sotuvchida narx, rang va mavjud razmer o‘zgarishi mumkin. Xaridni tasdiqlashdan oldin asl do‘kon sahifasini tekshiring.</p>
+</section>
+<section class="about" id="about"><div><span class="eyebrow">RAZMERIN NECHCHI</span><h2>To‘g‘ri razmer.<br><em>To‘g‘ri tanlov.</em></h2></div><p>Biz turli uslub va ehtiyojlar uchun oyoq kiyim modellarini bir joyga jamladik. Har bir mahsulot kartasidan sotuvchining asl sahifasiga o‘tishingiz mumkin.</p></section>
+</main>
+<footer id="footer"><a class="brand" href="#"><span class="brand-mark">R</span><span>RAZMERIN<br><b>NECHCHI</b></span></a><span>© 2026 RAZMERIN NECHCHI</span><span>Mahsulotlar asl sotuvchi sahifalariga bog‘langan.</span></footer>
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<button class="close" id="closeModal" aria-label="Yopish">×</button><span class="eyebrow">BUYURTMA BOSHLASH</span><h2 id="modalTitle">Ro‘yxatdan o‘tish</h2><p class="modal-desc">Davom etish uchun ma’lumotlaringizni kiriting.</p>
+<form id="registerForm"><label>Telefon raqami<input type="tel" id="phone" placeholder="+998 90 123 45 67" required pattern="\+?[0-9\s()-]{9,18}"></label><label>Yosh<input type="number" id="age" min="16" max="100" placeholder="Yoshingiz" required></label>
+<div class="secure-note"><span>🔒</span><div><b>Karta ma’lumotlari xavfsizligi</b><small>To‘liq karta raqamini bu saytda kiritmang. To‘lov faqat sotuvchining rasmiy, himoyalangan to‘lov sahifasida amalga oshiriladi.</small></div></div>
+<button class="submit-btn" type="submit">Davom etish <span>→</span></button><p class="form-status" id="formStatus" aria-live="polite"></p></form>
+</section></div>
+<script src="script.js"></script>
+</body></html>
